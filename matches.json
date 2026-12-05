@@ -1,5 +1,437 @@
 {
   "schema_version": "3.0",
-  "generated_at": "2026-12-05T01:22:57.417329+01:00",
-  "matches": []
+  "generated_at": "2026-12-05T18:36:16.075178+01:00",
+  "matches": [
+    {
+      "id": "2026-12-05-frosinone-internazionale",
+      "competition": "Serie A",
+      "context_type": "domestic_league",
+      "matchday": "14ª Giornata",
+      "kickoff_iso": "2026-12-05T17:00Z",
+      "venue": "Stadio Benito Stirpe",
+      "referee": {
+        "name": "Da verificare",
+        "cards_per_game": null,
+        "penalties_rate_pct": null,
+        "strictness": null
+      },
+      "teams": {
+        "home": {
+          "name": "Frosinone",
+          "position": 6,
+          "points": 23,
+          "goals_for": 28,
+          "goals_against": 20,
+          "xg_per_game": null,
+          "xga_per_game": null,
+          "recent_form": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ],
+          "split_stats": {
+            "label": "Casa",
+            "played": 7,
+            "points_per_game": 2.57,
+            "gf_per_game": 2.71,
+            "ga_per_game": 0.86,
+            "corners_for_avg": 6.71,
+            "cards_avg": 1.29
+          },
+          "absences": {
+            "confirmed_out": [],
+            "doubtful": []
+          },
+          "rest_days": null,
+          "upcoming_cup_fixture": null,
+          "probable_formation": null
+        },
+        "away": {
+          "name": "Internazionale",
+          "position": 3,
+          "points": 32,
+          "goals_for": 36,
+          "goals_against": 17,
+          "xg_per_game": null,
+          "xga_per_game": null,
+          "recent_form": [
+            "W",
+            "L",
+            "W",
+            "D",
+            "W"
+          ],
+          "split_stats": {
+            "label": "Trasferta",
+            "played": 6,
+            "points_per_game": 1.83,
+            "gf_per_game": 2.17,
+            "ga_per_game": 1.67,
+            "corners_for_avg": 6.17,
+            "cards_avg": 1.83
+          },
+          "absences": {
+            "confirmed_out": [],
+            "doubtful": [
+              "Marcus Thuram"
+            ]
+          },
+          "rest_days": null,
+          "upcoming_cup_fixture": null,
+          "probable_formation": null
+        }
+      },
+      "analysis": {
+        "1_outcome_1x2": {
+          "home_win": {
+            "min": 25.0,
+            "max": 35.0,
+            "mid": 30.0
+          },
+          "draw": {
+            "min": 21.0,
+            "max": 31.0,
+            "mid": 26.0
+          },
+          "away_win": {
+            "min": 39.0,
+            "max": 49.0,
+            "mid": 44.0
+          },
+          "drivers": [
+            "L'Inter vanta una caratura tecnica superiore e occupa il 3° posto con 32 punti e il miglior attacco (36 gol totali).",
+            "Il Frosinone ha un rendimento casalingo straordinario con 2.57 punti a gara, 2.71 gol segnati e solo 0.86 subiti allo Stirpe.",
+            "L'Inter in trasferta concede 1.67 gol a partita, lasciando margini concreti alle offensive ciociare."
+          ],
+          "anomalies": [
+            "Il rendimento interno del Frosinone (2.57 PPG) è superiore a quello complessivo dell'Inter in trasferta (1.83 PPG), rendendo la trasferta più insidiosa rispetto alla sola classifica generale."
+          ]
+        },
+        "2_goals": {
+          "over_2_5": {
+            "min": 57.0,
+            "max": 67.0,
+            "mid": 62.0
+          },
+          "under_2_5": {
+            "min": 33.0,
+            "max": 43.0,
+            "mid": 38.0
+          },
+          "btts_yes": {
+            "min": 59.0,
+            "max": 69.0,
+            "mid": 64.0
+          },
+          "btts_no": {
+            "min": 31.0,
+            "max": 41.0,
+            "mid": 36.0
+          },
+          "drivers": [
+            "Entrambe le formazioni producono un volume offensivo elevatissimo: 19.29 tiri e 2.71 gol/gara interni per il Frosinone, 19.17 tiri e 2.17 gol/gara esterni per l'Inter.",
+            "I nerazzurri hanno concesso 10 gol in 6 trasferte (1.67 di media), favorendo l'esito Goal ed Over 2.5."
+          ]
+        },
+        "3_corners": {
+          "line": 9.5,
+          "over_line": {
+            "min": 63.0,
+            "max": 73.0,
+            "mid": 68.0
+          },
+          "under_line": {
+            "min": 27.0,
+            "max": 37.0,
+            "mid": 32.0
+          },
+          "most_corners_team": "home",
+          "most_corners_prob": {
+            "min": 44.0,
+            "max": 54.0,
+            "mid": 49.0
+          },
+          "drivers": [
+            "Medie corner individuali elevatissime: 6.71 corner battuti a partita in casa dal Frosinone e 6.17 dall'Inter in trasferta.",
+            "La somma delle medie proiettata supera agevolmente la linea di 9.5 corner complessivi."
+          ]
+        },
+        "4_team_cards": {
+          "line": 3.5,
+          "over_line": {
+            "min": 37.0,
+            "max": 47.0,
+            "mid": 42.0
+          },
+          "under_line": {
+            "min": 53.0,
+            "max": 63.0,
+            "mid": 58.0
+          },
+          "most_cards_team": "away",
+          "most_cards_prob": {
+            "min": 52.0,
+            "max": 62.0,
+            "mid": 57.0
+          },
+          "drivers": [
+            "Frosinone molto disciplinato in casa con appena 1.29 cartellini a partita.",
+            "L'Inter subisce leggermente più ammonizioni fuori casa (1.83 di media), ma la somma totale (3.12) resta sotto la linea 3.5."
+          ]
+        },
+        "5_penalties": {
+          "penalty_yes": {
+            "min": 24.0,
+            "max": 34.0,
+            "mid": 29.0
+          },
+          "favored_team": "away",
+          "drivers": [
+            "L'alto numero di tocchi in area e i frequenti inserimenti offensivi dell'Inter aumentano l'incidenza di contatti da rigore."
+          ]
+        },
+        "6_player_goals": [
+          {
+            "player": "Hakan Calhanoglu",
+            "team": "away",
+            "role": "CC",
+            "expected_starter": true,
+            "set_piece_duty": "penalties",
+            "prob": {
+              "min": 22.0,
+              "max": 32.0,
+              "mid": 27.0
+            },
+            "key_metric": "Rigorista designato e pericoloso tiratore dalla media distanza contro difese che concedono spazi."
+          }
+        ],
+        "7_player_cards": [],
+        "data_quality": {
+          "confidence": "medium",
+          "sources_used": [
+            "football-data.co.uk",
+            "Google News RSS"
+          ],
+          "coverage_gaps": [
+            "Dati xG e xGA non disponibili nei feed per entrambe le squadre.",
+            "Designazione arbitrale specifica non ancora confermata nei report recenti.",
+            "Aggiornamenti limitati su infortuni specifici per la rosa del Frosinone."
+          ],
+          "pre_kickoff_checks": [
+            "Verificare la presenza tra i titolari di Marcus Thuram dopo il risentimento fisico segnalato in nazionale.",
+            "Controllare la designazione ufficiale dell'arbitro e il relativo trend di cartellini."
+          ]
+        }
+      }
+    },
+    {
+      "id": "2026-12-05-napoli-lecce",
+      "competition": "Serie A",
+      "context_type": "domestic_league",
+      "matchday": "14ª Giornata",
+      "kickoff_iso": "2026-12-05T19:45Z",
+      "venue": "Stadio Diego Armando Maradona",
+      "referee": {
+        "name": "Da verificare",
+        "cards_per_game": null,
+        "penalties_rate_pct": null,
+        "strictness": null
+      },
+      "teams": {
+        "home": {
+          "name": "Napoli",
+          "position": 8,
+          "points": 19,
+          "goals_for": 19,
+          "goals_against": 14,
+          "xg_per_game": null,
+          "xga_per_game": null,
+          "recent_form": [
+            "W",
+            "L",
+            "D",
+            "W",
+            "D"
+          ],
+          "split_stats": {
+            "label": "Casa",
+            "played": 6,
+            "points_per_game": 1.83,
+            "gf_per_game": 1.67,
+            "ga_per_game": 1.0,
+            "corners_for_avg": 5.67,
+            "cards_avg": 1.5
+          },
+          "absences": {
+            "confirmed_out": [],
+            "doubtful": []
+          },
+          "rest_days": null,
+          "upcoming_cup_fixture": null,
+          "probable_formation": null
+        },
+        "away": {
+          "name": "Lecce",
+          "position": 15,
+          "points": 10,
+          "goals_for": 13,
+          "goals_against": 27,
+          "xg_per_game": null,
+          "xga_per_game": null,
+          "recent_form": [
+            "L",
+            "L",
+            "D",
+            "L",
+            "L"
+          ],
+          "split_stats": {
+            "label": "Trasferta",
+            "played": 7,
+            "points_per_game": 1.0,
+            "gf_per_game": 1.0,
+            "ga_per_game": 1.86,
+            "corners_for_avg": 3.71,
+            "cards_avg": 2.14
+          },
+          "absences": {
+            "confirmed_out": [],
+            "doubtful": []
+          },
+          "rest_days": null,
+          "upcoming_cup_fixture": null,
+          "probable_formation": null
+        }
+      },
+      "analysis": {
+        "1_outcome_1x2": {
+          "home_win": {
+            "min": 62.0,
+            "max": 72.0,
+            "mid": 67.0
+          },
+          "draw": {
+            "min": 16.0,
+            "max": 26.0,
+            "mid": 21.0
+          },
+          "away_win": {
+            "min": 8.0,
+            "max": 16.0,
+            "mid": 12.0
+          },
+          "drivers": [
+            "Netto divario in classifica tra Napoli (19 pt, 8° posto) e Lecce (10 pt, 15° posto).",
+            "Rendimento casalingo solido del Napoli con 1.83 punti a partita e 16.33 tiri medi a gara.",
+            "Stato di forma pessimo del Lecce che ha raccolto un solo punto nelle ultime 5 partite (L-L-D-L-L)."
+          ],
+          "anomalies": [
+            "Il Napoli ha una produzione offensiva casalinga non esagerata (1.67 GF/partita) rispetto all'alto volume di tiri creati (16.33)."
+          ]
+        },
+        "2_goals": {
+          "over_2_5": {
+            "min": 49.0,
+            "max": 59.0,
+            "mid": 54.0
+          },
+          "under_2_5": {
+            "min": 41.0,
+            "max": 51.0,
+            "mid": 46.0
+          },
+          "btts_yes": {
+            "min": 40.0,
+            "max": 50.0,
+            "mid": 45.0
+          },
+          "btts_no": {
+            "min": 50.0,
+            "max": 60.0,
+            "mid": 55.0
+          },
+          "drivers": [
+            "La difesa del Lecce concede mediamente 1.86 reti a partita in trasferta (27 gol subiti totali in campionato).",
+            "Napoli che concede mediamente 1.0 gol a gara al Maradona, rendendo il BTTS No leggermente favorito."
+          ]
+        },
+        "3_corners": {
+          "line": 9.5,
+          "over_line": {
+            "min": 43.0,
+            "max": 53.0,
+            "mid": 48.0
+          },
+          "under_line": {
+            "min": 47.0,
+            "max": 57.0,
+            "mid": 52.0
+          },
+          "most_corners_team": "home",
+          "most_corners_prob": {
+            "min": 67.0,
+            "max": 77.0,
+            "mid": 72.0
+          },
+          "drivers": [
+            "Somma delle medie corner pari a 9.38 (Napoli casa 5.67, Lecce trasferta 3.71), appena sotto la linea 9.5.",
+            "Napoli ampiamente favorito nel computo dei calci d'angolo grazie al baricentro alto e ai 16.33 tiri medi interni."
+          ]
+        },
+        "4_team_cards": {
+          "line": 3.5,
+          "over_line": {
+            "min": 47.0,
+            "max": 57.0,
+            "mid": 52.0
+          },
+          "under_line": {
+            "min": 43.0,
+            "max": 53.0,
+            "mid": 48.0
+          },
+          "most_cards_team": "away",
+          "most_cards_prob": {
+            "min": 59.0,
+            "max": 69.0,
+            "mid": 64.0
+          },
+          "drivers": [
+            "Medie cartellini combinate pari a 3.64 (Napoli 1.50, Lecce 2.14).",
+            "Il Lecce è portato a commettere più falli di frustrazione e interdizione in trasferta difendendosi a oltranza."
+          ]
+        },
+        "5_penalties": {
+          "penalty_yes": {
+            "min": 22.0,
+            "max": 34.0,
+            "mid": 28.0
+          },
+          "favored_team": "home",
+          "drivers": [
+            "Pressione offensiva costante del Napoli in area avversaria favorita dai 6.33 tiri nello specchio di media interna contro una retroguardia vulnerabile."
+          ]
+        },
+        "6_player_goals": [],
+        "7_player_cards": []
+      },
+      "data_quality": {
+        "confidence": "medium",
+        "sources_used": [
+          "football-data.co.uk",
+          "Google News RSS"
+        ],
+        "coverage_gaps": [
+          "Dati xG e xGA non disponibili nel feed fornito.",
+          "Assenza di dettagli specifici sulle formazioni ufficiali e sull'arbitro designato nei feed recenti."
+        ],
+        "pre_kickoff_checks": [
+          "Verificare l'ufficialità della designazione arbitrale e lo storico di cartellini/rigori del fischietto.",
+          "Monitorare le formazioni ufficiali 60 minuti prima del fischio d'inizio per confermare la presenza dei titolari chiave."
+        ]
+      }
+    }
+  ]
 }
